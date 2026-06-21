@@ -1,0 +1,13 @@
+<h1>لیست کتاب ها</h1>
+
+{% for book in books %}
+
+<p>
+{{ book.title }}
+-
+{{ book.author }}
+-
+{{ book.price }}
+</p>
+
+{% endfor %}
